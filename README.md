@@ -9,6 +9,11 @@
 
 A Claude Code skill that enhances game development plans using **Sir David Braben's design philosophy**—the legendary approach that fit an entire galaxy into six bytes on a BBC Micro in 1984.
 
+## Part of the BEYOND TRIBONACCI project
+[BEYOND-TRIBONACCI](https://github.com/MushroomFleet/BEYOND-TRIBONACCI)
+[Zerobytes-Skill](https://github.com/MushroomFleet/Zerobytes-Skill)
+[Braben-Building-Principles-Skill](https://github.com/MushroomFleet/Braben-Building-Principles-Skill)
+
 ## 🌌 What Is This?
 
 This skill analyzes game design documents, codebases, and technical specifications against ten core dimensions derived from David Braben's 40-year career creating Elite, Frontier: Elite II, Elite Dangerous, Planet Coaster, and Planet Zoo.
